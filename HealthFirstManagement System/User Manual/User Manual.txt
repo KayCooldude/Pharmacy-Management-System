@@ -1,0 +1,18 @@
+Default Login Credentials:
+User 1: Username: India  
+        Password: Admin123
+		Role: Admin 
+
+User 2: Username: cece
+        Password: 1234
+        Role: Cashier 
+
+My table on my view users tab does not display users, but you can view user through the update user and by clicking the 
+update button after entering the username.
+
+list of additional users by username:
+User 3: Nk
+User 4: Just
+User 5: Tr
+
+		
